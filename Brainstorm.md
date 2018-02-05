@@ -3,7 +3,7 @@ An desktop application that will create your personal list of movies (and TV sho
 
 ## Technologies Stack
 - React
-- ESLint (w/ Airbnb style-guide)
+- ESLint (with Airbnb style-guide)
 - Redux*
 - Redux-Saga* 
 - React-Router
