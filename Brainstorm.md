@@ -4,8 +4,8 @@ An desktop application that will create your personal list of movies (and TV sho
 ## Technologies Stack
 - React
 - ESLint (w/ Airbnb style-guide)
-- Redux
-- Redux-Saga
+- Redux*
+- Redux-Saga* 
 - React-Router
 - styled-components
 - Semantic-UI React
@@ -17,3 +17,5 @@ An desktop application that will create your personal list of movies (and TV sho
 - Login section (in a modal)
 - To watch list
 - Details (with trailers, similar movies, etc)
+
+ps: i decided to use redux and redux-saga just for learning purposes, this tools are not really necessary and i probably would be able to develop this app without it (at least for now). 
