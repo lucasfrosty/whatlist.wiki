@@ -1,0 +1,31 @@
+{
+  [uuid]: [
+    {
+      id,
+      type,
+      data,
+    },
+    {
+      id,
+      type,
+      data,
+    }
+  ],
+  [uuid2]: [
+    {
+      id,
+      type,
+      data,
+    },
+    {
+      id,
+      type,
+      data
+    },
+    {
+      id,
+      type,
+      data,
+    }
+  ]
+}
