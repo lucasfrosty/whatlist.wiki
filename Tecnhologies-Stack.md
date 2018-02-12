@@ -1,9 +1,9 @@
 ## Technologies Stack
 - React (with create-react-app)
 - ESLint (with Airbnb style-guide)
-- Redux*
+- Redux
 - React-Router
-- styled-components
+- styled-components (will be migrated to ``react-emotion`` soon)
 - Semantic-UI React
 - Firebase (for database and authentication)
 
