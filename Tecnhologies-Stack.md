@@ -1,4 +1,4 @@
-## Technologies Stack
+## Using
 - React (with create-react-app)
 - ESLint (with Airbnb style-guide)
 - Redux
