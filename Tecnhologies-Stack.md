@@ -1,6 +1,6 @@
 ## Using
 - React (with create-react-app)
-- ESLint (with Airbnb style-guide)
+- ESLint (with my personal style-guide)
 - Redux
 - React-Router
 - styled-components (will be migrated to emotion soon)
