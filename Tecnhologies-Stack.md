@@ -4,7 +4,7 @@
 - Prettier
 - Redux
 - React-Router
-- React-Loadable
+- React-Loadable (for code splitting)
 - styled-components (will be migrated to emotion soon)
 - Semantic-UI React
 - Firebase (for database and authentication)
